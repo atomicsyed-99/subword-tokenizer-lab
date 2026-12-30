@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="294" viewBox="0 0 720 294">
+<rect width="720" height="294" rx="15" fill="#102038"/>
+<g font-family="system-ui,sans-serif" fill="#eef5ff">
+<text x="25" y="35" font-size="22" font-weight="bold">Held-out token counts</text>
+<text x="25" y="59" font-size="13" fill="#b4c8df">Raw bytes vs 80 learned merges (336 vocabulary entries)</text>
+<text x="25" y="94" font-size="14">Familiar</text>
+<rect x="140" y="76" width="500" height="23" rx="4" fill="#697d99"/><text x="650" y="94" font-size="14">834</text>
+<rect x="140" y="104" width="186" height="23" rx="4" fill="#32d6b8"/><text x="336" y="121" font-size="14">310</text>
+<text x="25" y="171" font-size="14">Stress</text>
+<rect x="140" y="153" width="225" height="23" rx="4" fill="#697d99"/><text x="375" y="170" font-size="14">375</text>
+<rect x="140" y="181" width="173" height="23" rx="4" fill="#32d6b8"/><text x="323" y="198" font-size="14">288</text>
+<rect x="25" y="229" width="15" height="15" fill="#697d99"/><text x="47" y="242" font-size="14">Byte baseline</text>
+<rect x="195" y="229" width="15" height="15" fill="#32d6b8"/><text x="217" y="242" font-size="14">BPE</text>
+<text x="25" y="274" font-size="14" fill="#b4c8df">36/36 held-out titles decoded exactly. Fictional data only.</text>
+</g></svg>

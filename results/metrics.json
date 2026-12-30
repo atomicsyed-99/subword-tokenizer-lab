@@ -1,0 +1,110 @@
+{
+  "0": {
+    "vocab_size": 256,
+    "train": {
+      "documents": 48,
+      "unicode_codepoints": 1684,
+      "byte_tokens": 1684,
+      "bpe_tokens": 1684,
+      "reduction_pct": 0.0,
+      "exact_roundtrips": 48
+    },
+    "held_out_familiar": {
+      "documents": 24,
+      "unicode_codepoints": 834,
+      "byte_tokens": 834,
+      "bpe_tokens": 834,
+      "reduction_pct": 0.0,
+      "exact_roundtrips": 24
+    },
+    "held_out_stress": {
+      "documents": 12,
+      "unicode_codepoints": 281,
+      "byte_tokens": 375,
+      "bpe_tokens": 375,
+      "reduction_pct": 0.0,
+      "exact_roundtrips": 12
+    }
+  },
+  "20": {
+    "vocab_size": 276,
+    "train": {
+      "documents": 48,
+      "unicode_codepoints": 1684,
+      "byte_tokens": 1684,
+      "bpe_tokens": 900,
+      "reduction_pct": 46.56,
+      "exact_roundtrips": 48
+    },
+    "held_out_familiar": {
+      "documents": 24,
+      "unicode_codepoints": 834,
+      "byte_tokens": 834,
+      "bpe_tokens": 540,
+      "reduction_pct": 35.25,
+      "exact_roundtrips": 24
+    },
+    "held_out_stress": {
+      "documents": 12,
+      "unicode_codepoints": 281,
+      "byte_tokens": 375,
+      "bpe_tokens": 298,
+      "reduction_pct": 20.53,
+      "exact_roundtrips": 12
+    }
+  },
+  "80": {
+    "vocab_size": 336,
+    "train": {
+      "documents": 48,
+      "unicode_codepoints": 1684,
+      "byte_tokens": 1684,
+      "bpe_tokens": 384,
+      "reduction_pct": 77.2,
+      "exact_roundtrips": 48
+    },
+    "held_out_familiar": {
+      "documents": 24,
+      "unicode_codepoints": 834,
+      "byte_tokens": 834,
+      "bpe_tokens": 310,
+      "reduction_pct": 62.83,
+      "exact_roundtrips": 24
+    },
+    "held_out_stress": {
+      "documents": 12,
+      "unicode_codepoints": 281,
+      "byte_tokens": 375,
+      "bpe_tokens": 288,
+      "reduction_pct": 23.2,
+      "exact_roundtrips": 12
+    }
+  },
+  "160": {
+    "vocab_size": 377,
+    "train": {
+      "documents": 48,
+      "unicode_codepoints": 1684,
+      "byte_tokens": 1684,
+      "bpe_tokens": 144,
+      "reduction_pct": 91.45,
+      "exact_roundtrips": 48
+    },
+    "held_out_familiar": {
+      "documents": 24,
+      "unicode_codepoints": 834,
+      "byte_tokens": 834,
+      "bpe_tokens": 265,
+      "reduction_pct": 68.23,
+      "exact_roundtrips": 24
+    },
+    "held_out_stress": {
+      "documents": 12,
+      "unicode_codepoints": 281,
+      "byte_tokens": 375,
+      "bpe_tokens": 288,
+      "reduction_pct": 23.2,
+      "exact_roundtrips": 12
+    }
+  }
+}
